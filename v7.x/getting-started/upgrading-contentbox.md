@@ -11,7 +11,7 @@ If you upgrade from minor to minor or patch level, you most likely do not need a
 ContentBox 7 is a major change of runtime and install. Read this before you start.
 
 * **BoxLang only.** Adobe ColdFusion and Lucee are not supported. Move your site to BoxLang with the `bx-compat-cfml` module first and test it. Your own themes, widgets and modules need to run on BoxLang too.
-* **No web installer.** The `contentbox-installer` module is gone. Set up with [`contentbox setup`](commandbox-installation.md) or the `CONTENTBOX_*` environment variables, see [First Start and Setup](first-start-and-setup.md).
+* **No web installer.** The `contentbox-installer` module is gone. Set up with [`contentbox setup`](installation/commandbox-installation.md) or the `CONTENTBOX_*` environment variables, see [First Start and Setup](installation/first-start-and-setup.md).
 * **Passwords.** The `BCrypt` module is replaced by the BoxLang `bx-password-encrypt` module. Existing hashes keep working, they are standard bcrypt. New and changed passwords use cost 12.
 * **Databases.** MySQL 5.7, HyperSonicSQL and Apache Derby are no longer supported.
 * **PostgreSQL.** The 7.0 migrations create lowercase table and column names. A PostgreSQL database that 6.x built with mixed case names needs checking before you migrate, [contact us](https://www.ortussolutions.com/contact) if unsure.
