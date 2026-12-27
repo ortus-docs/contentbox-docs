@@ -4,13 +4,18 @@ description: Run ContentBox in a container
 
 # Docker
 
-The official image is `ortussolutions/contentbox`. ContentBox 7 images are built on [`ortussolutions/boxlang:miniserver`](https://hub.docker.com/r/ortussolutions/boxlang), so the settings of that image apply too (`PORT`, `MAX_MEMORY`, `DEBUG` ...). The source is at [Ortus-Solutions/docker-contentbox](https://github.com/Ortus-Solutions/docker-contentbox).
+The official image is `ortussolutions/contentbox`, in two flavors: the BoxLang **MiniServer** (default) and **CommandBox** running BoxLang. The source is at [Ortus-Solutions/docker-contentbox](https://github.com/Ortus-Solutions/docker-contentbox).
 
-## Tags
+## Images and tags
 
-* `:latest` the latest stable ContentBox
-* `:7.0.0` a specific version
-* `:snapshot` the development version
+| | MiniServer (default) | CommandBox |
+|---|---|---|
+| Built from | [`ortussolutions/boxlang:miniserver`](https://hub.docker.com/r/ortussolutions/boxlang) | [`ortussolutions/commandbox:jdk21`](https://hub.docker.com/r/ortussolutions/commandbox) with the BoxLang engine (1.20.1) |
+| Latest stable | `:latest` | `:commandbox-latest` |
+| A version | `:7.0.0` | `:7.0.0-commandbox` |
+| Development | `:snapshot` | `:commandbox-snapshot` |
+
+Both use the same settings on this page. Settings of the base image also apply: `PORT`, `MAX_MEMORY`, `DEBUG` for the MiniServer, and `BOX_SERVER_*` overrides for CommandBox.
 
 ## Quick start
 
