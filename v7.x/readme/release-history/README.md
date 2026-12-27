@@ -6,6 +6,10 @@ description: A snapshot overview of our major versions
 
 In this section, you will find the release notes for each version we release under this major version. If you are looking for the release notes of previous major versions, use the version switcher at the top left of this documentation book. Here is a breakdown of our major version releases.
 
+## Version 7.0
+
+Version 7 moves ContentBox to BoxLang with Hibernate 7, removes the web installer in favor of CLI and environment setup, and adds Express, WAR and Docker packages built for it. See the [7.0.0 notes](7.0.0.md).
+
 ## Version 6.0
 
 Version 6 is a major architectural shift for ContentBox as we expand its API headless capabilities, introduce content templates, upgrade to ColdBox7, solidify the multi-site core, and much more.

@@ -3,6 +3,7 @@
 * [Introduction](README.md)
   * [Contributing Guide](readme/contributing-guide.md)
   * [Release History](readme/release-history/README.md)
+    * [7.0.0](readme/release-history/7.0.0.md)
     * [6.3.x](readme/release-history/6.3.x.md)
     * [6.1.0](readme/release-history/6.1.0.md)
     * [6.0.5](readme/release-history/6.0.5.md)
@@ -17,10 +18,13 @@
 
 * [Installation](getting-started/installation/README.md)
   * [System Requirements](getting-started/installation/system-requirements.md)
-  * [\*CommandBox Installation](getting-started/installation/commandbox-installation.md)
+  * [\*ContentBox CLI](getting-started/installation/commandbox-installation.md)
+  * [First Start and Setup](getting-started/installation/first-start-and-setup.md)
+  * [Express](getting-started/installation/express.md)
+  * [Docker](getting-started/installation/docker.md)
+  * [WAR](getting-started/installation/war.md)
   * [Source Installation](getting-started/installation/source-installation.md)
   * [Existing ColdBox Application](getting-started/installation/existing-coldbox-application.md)
-  * [Docker](getting-started/installation/docker.md)
 * [Updates](getting-started/upgrading-contentbox.md)
 
 ## Usage

@@ -4,42 +4,46 @@ description: Learn how to upgrade ContentBox CMS with just a couple of steps.
 
 # Updates
 
-ContentBox is upgraded using CommandBox via the CLI.  If you are upgrading from minor to minor/patch level, most likely you won't need to follow an upgrade guide.  However, if you are upgrading between major versions make sure you visit each of the major versions' upgrade guide first.
+If you upgrade from minor to minor or patch level, you most likely do not need a guide. When you upgrade between major versions, read the guide of each major version first.
+
+## Upgrading from 6.x to 7
+
+ContentBox 7 is a major change of runtime and install. Read this before you start.
+
+* **BoxLang only.** Adobe ColdFusion and Lucee are not supported. Move your site to BoxLang with the `bx-compat-cfml` module first and test it. Your own themes, widgets and modules need to run on BoxLang too.
+* **No web installer.** The `contentbox-installer` module is gone. Set up with [`contentbox setup`](commandbox-installation.md) or the `CONTENTBOX_*` environment variables, see [First Start and Setup](first-start-and-setup.md).
+* **Passwords.** The `BCrypt` module is replaced by the BoxLang `bx-password-encrypt` module. Existing hashes keep working, they are standard bcrypt. New and changed passwords use cost 12.
+* **Databases.** MySQL 5.7, HyperSonicSQL and Apache Derby are no longer supported.
+* **PostgreSQL.** The 7.0 migrations create lowercase table and column names. A PostgreSQL database that 6.x built with mixed case names needs checking before you migrate, [contact us](https://www.ortussolutions.com/contact) if unsure.
+* **Dependencies.** `cfmigrations` and `qb` are now production dependencies, and the migrations can run when the site starts.
+* **Packages.** Express is a MiniServer with a bundled Java 21 and the Docker image is built on BoxLang. There is a WAR for Tomcat.
 
 ## Make a full backup
 
-Make sure you backup your database and source, just in case.  We recommend running this against a development instance first and then moving on to production instances.
+Back up your database and source. Try the upgrade on a development copy first.
 
-## Update Command
+## Update
 
-When you are ready with your backups, open up a CommandBox shell using `box` in the root of your project.
-
-{% hint style="danger" %}
-Make sure your `.env` and credentials are seeded
-{% endhint %}
+With the ContentBox CLI project, in the root of your site:
 
 ```bash
-# Run the update of the core dependencies
 update --force
 ```
 
-This will update ColdBox and ContentBox respectively and any other `dependencies` listed in your `box.json`
+This updates ColdBox, ContentBox and the other `dependencies` of your `box.json`. Make sure your `.env` credentials are set.
 
-## Run database migrations
+## Run the database migrations
 
-Now that the ContentBox source has been upgraded, let's run the database migrations
-
-```
-# Run the migrations
-run-script contentbox:migrate:up
+```bash
+contentbox setup migrate=true
 ```
 
-Once they run, you are ready to roll!
+or start the site with `CONTENTBOX_AUTO_MIGRATE=true`. Express, WAR and Docker installs: replace the package or image with the new version and keep your database and `contentbox-custom` folder.
 
 ## Professional Updating
 
-The ContentBox team can also do the heavy lifting for you as we are a professional open source project. So just contact us and we will update or install any ContentBox instances in a secure and fast way!
+The ContentBox team can do the heavy lifting for you, [contact us](https://www.ortussolutions.com/contact).
 
 ## Issues Upgrading
 
-If you encounter any issues upgrading, please make sure you contact us via our [community discourse.](https://community.ortussolutions.com/c/communities/contentbox/15)
+Ask in our [community forum](https://community.ortussolutions.com/c/communities/contentbox/15).

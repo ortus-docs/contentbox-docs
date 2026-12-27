@@ -8,27 +8,21 @@ If you already have a ColdBox application and wish to install ContentBox, you mo
 
 ## System Requirements
 
-Please note that ContentBox requires ColdBox 7.x
+ContentBox 7 requires ColdBox 8 on BoxLang 1.20+ with the `bx-orm` 2 module. Adobe ColdFusion and Lucee are not supported.
+
+{% hint style="warning" %}
+This page is being reviewed for ContentBox 7. The steps below were written for 6.x, so check each setting against the ContentBox 7 `site` package (`contentbox-site`), which is a working example of a ContentBox application.
+{% endhint %}
 
 ## Step 1: Dependencies
 
 Since version 3.5.0, you can now issue a command in CommandBox to install the ContentBox module into an existing ColdBox application. Just open a `box` shell in the root of your ColdBox application and use the following command:
 
 ```
-install contentbox,contentbox-installer-module
+install contentbox
 ```
 
-This will install the ContentBox module with all of its dependencies under the `/modules/contentbox` and the ContentBox installer module under `/modules/contentbox-installer`.&#x20;
-
-### Lucee ORM Extension
-
-If you are using Lucee, then you need to use the Ortus ORM Extension [https://orm-extension.ortusbooks.com/getting-started/installation](https://orm-extension.ortusbooks.com/getting-started/installation)
-
-```
-box install D062D72F-F8A2-46F0-8CBC91325B2F067B@6.4.0
-```
-
-{% embed url="https://forgebox.io/view/D062D72F-F8A2-46F0-8CBC91325B2F067B" %}
+This installs the ContentBox module with all of its dependencies under `/modules/contentbox`. There is no installer module: set up with the [CLI or environment variables](first-start-and-setup.md).
 
 ## Step 2: `Application.cfc` Updates
 
@@ -108,7 +102,6 @@ Below are the env settings for ContentBox to run, spice up as needed
 APPNAME=ContentBox Dev
 # This can be development, staging, production or custom.
 ENVIRONMENT=development
-# The password for the CFML Engine Administrator
 CFCONFIG_ADMINPASSWORD=contentbox
 # The ColdBox Reinit password
 COLDBOX_REINITPASSWORD=contentbox
@@ -143,7 +136,7 @@ ORM_SECONDARY_CACHE_PROVIDER=ehcache
 # ----------------------------------------------------------------
 # These settings configure the datasource connection to your database
 # Please make sure you read the comments as there are differences
-# between Adobe and Lucee. Uncomment your rdbms of choice, the options are:
+# between databases. Uncomment your rdbms of choice, the options are:
 # - MySQL 5.7
 # - MySQL 5.8
 # - PostgreSQL
@@ -234,7 +227,7 @@ caches = {
 }
 ```
 
-Once these updates are done, then you can start up the server and visit the installer URL: `http://localhost:port/cbInstaller`
+Once these updates are done, then set the `CONTENTBOX_AUTO_MIGRATE` and `CONTENTBOX_ADMIN_*` variables of [First Start and Setup](first-start-and-setup.md) and start the server. There is no installer URL.
 
 ## Step 6 (Optional) : UI Route
 
