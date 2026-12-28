@@ -93,6 +93,7 @@
     * [An Easy Example](usage/using-contentbox/widgets/widget-example.md)
     * [Inside the Page Editor](usage/using-contentbox/widgets/widget-page-editor.md)
 * [Developing For ContentBox](usage/developing-for-contentbox.md)
+* [REST API](usage/rest-api/README.md)
 
 ## Front End Development <a href="#font-end-development" id="font-end-development"></a>
 
