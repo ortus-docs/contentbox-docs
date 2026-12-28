@@ -20,6 +20,7 @@
   * [System Requirements](getting-started/installation/system-requirements.md)
   * [\*ContentBox CLI](getting-started/installation/commandbox-installation.md)
   * [First Start and Setup](getting-started/installation/first-start-and-setup.md)
+  * [Downloads](getting-started/installation/downloads.md)
   * [Express](getting-started/installation/express.md)
   * [Docker](getting-started/installation/docker.md)
   * [WAR](getting-started/installation/war.md)

@@ -8,7 +8,7 @@ Use this when you run BoxLang yourself (MiniServer, a servlet container or Comma
 
 ## 1. Get the application
 
-Download `contentbox-app-{version}.zip` from the [releases](https://www.ortussolutions.com/products/contentbox#download), check its `.sha512` and unzip it into your web root. It holds the site, the ContentBox module with its dependencies and ColdBox.
+Download `contentbox-app-latest.zip` (or a versioned `contentbox-app-7.0.0.zip`, see [Downloads](downloads.md)) from `https://downloads.ortussolutions.com/ortussolutions/contentbox/`, check its `.sha512` and unzip it into your web root. It holds the site, the ContentBox module with its dependencies and ColdBox.
 
 ## 2. Prepare BoxLang
 

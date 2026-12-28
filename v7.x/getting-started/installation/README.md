@@ -8,6 +8,7 @@ ContentBox 7 runs on [BoxLang](https://boxlang.io) and has **no web installer**.
 
 | I want to... | Use |
 |---|---|
+| Find a download link, latest or snapshot | [Downloads](downloads.md) |
 | Install and develop with the CLI | [ContentBox CLI](commandbox-installation.md) |
 | Try ContentBox from a folder or a USB stick, no install | [Express](express.md) |
 | Run it in a container | [Docker](docker.md) |

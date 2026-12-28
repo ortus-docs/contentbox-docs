@@ -6,12 +6,12 @@ description: A self contained ContentBox with its own Java runtime
 
 Express is a folder with everything in it: ContentBox, the BoxLang MiniServer and a Java 21 runtime (Liberica JDK Lite). Unzip it and start it, nothing else to install. It is like a USB edition of ContentBox.
 
-Downloads are on the [ContentBox releases](https://www.ortussolutions.com/products/contentbox#download). Choose your platform: `linux-amd64`, `linux-aarch64`, `macos-amd64`, `macos-aarch64` or `windows-amd64`.
+Get the file for your platform from [Downloads](downloads.md): `linux-amd64`, `linux-aarch64`, `macos-amd64`, `macos-aarch64` or `windows-amd64`. For example, `https://downloads.ortussolutions.com/ortussolutions/contentbox/contentbox-express-latest-linux-amd64.tar.gz`.
 
 ## Start it
 
 ```bash
-tar xzf contentbox-express-7.0.0-linux-amd64.tar.gz
+tar xzf contentbox-express-latest-linux-amd64.tar.gz
 cd contentbox-express
 ./start.sh
 ```

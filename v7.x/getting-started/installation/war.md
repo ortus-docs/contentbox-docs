@@ -8,7 +8,7 @@ The ContentBox WAR runs on the BoxLang servlet. It is tested on **Apache Tomcat 
 
 ## Deploy
 
-Copy `contentbox-7.0.0.war` to the `webapps` folder of Tomcat as `ROOT.war` (the site at `/`) and set the environment of the Tomcat process:
+Download `contentbox-latest.war` (or a versioned `contentbox-7.0.0.war`, see [Downloads](downloads.md)) from `https://downloads.ortussolutions.com/ortussolutions/contentbox/`, check its `.sha512`, and copy it to the `webapps` folder of Tomcat as `ROOT.war` (the site at `/`) and set the environment of the Tomcat process:
 
 ```bash
 export CONTENTBOX_AUTO_MIGRATE=true
