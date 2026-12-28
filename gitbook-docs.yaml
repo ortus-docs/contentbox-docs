@@ -15,3 +15,5 @@ site:
       default: true
       content:
         directory: ./v7.x
+openapi:
+  contentbox-api: https://apidocs.ortussolutions.com/contentbox/7.0.0-snapshot/contentbox-swagger.json
