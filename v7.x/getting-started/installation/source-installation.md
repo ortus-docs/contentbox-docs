@@ -13,7 +13,7 @@ Download `contentbox-app-latest.zip` (or a versioned `contentbox-app-7.0.0.zip`,
 ## 2. Prepare BoxLang
 
 * BoxLang 1.20+ on Java 21
-* Install the modules: `bx-orm`, `bx-compat-cfml`, `bx-esapi`, `bx-mail`, `bx-pdf`, `bx-password-encrypt` and the JDBC module of your database (`bx-sqlite`, `bx-mysql`, `bx-postgresql`, `bx-mssql` or `bx-oracle`). The exact versions are in the `BX_MODULES` list of `build/Build.bx` in the ContentBox repository.
+* Install the modules: `bx-orm`, `bx-compat-cfml`, `bx-esapi`, `bx-mail`, `bx-pdf`, `bx-password-encrypt`, `bx-image` and the JDBC module of your database (`bx-sqlite`, `bx-mysql`, `bx-postgresql`, `bx-mssql` or `bx-oracle`). The exact versions are in the `BX_MODULES` list of `build/Build.bx` in the ContentBox repository.
 * Register the `contentbox` datasource in your `boxlang.json`. Express uses [this one](https://github.com/Ortus-Solutions/ContentBox/blob/development/build/resources/boxlang.json), which reads `DB_DRIVER`, `DB_CONNECTIONSTRING`, `DB_USER` and `DB_PASSWORD` from the environment.
 * Create an empty database (not needed for SQLite).
 
